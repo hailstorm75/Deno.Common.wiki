@@ -8,30 +8,30 @@ Class representing a mathematical matrix
 #### Public  properties
 | Type | Name | Methods |
 | --- | --- | --- |
-| `Type` | [`MatrixType`](wiki#matrixtype)<br>Matrix type | `get` |
-| `T` | [`MatrixValues`](wiki#matrixvalues)<br>Matrix data | `get` `set` |
+| `Type` | [`MatrixType`](Matrix<T>#matrixtype)<br>Matrix type | `get` |
+| `T` | [`MatrixValues`](Matrix<T>#matrixvalues)<br>Matrix data | `get` `set` |
 
 ### Methods
 #### Public Static methods
 | Returns | Name |
 | --- | --- |
-| [`Matrix`](commonmathmatricies-MatrixT) | `operator` [`*`](wiki#operator-12)(`...`) |
-| [`Matrix`](commonmathmatricies-MatrixT) | `operator` [`+`](wiki#operator-)([`Matrix`](commonmathmatricies-MatrixT)&lt;`T`&gt; m, [`Matrix`](commonmathmatricies-MatrixT)&lt;`T`&gt; n) |
-| [`Matrix`](commonmathmatricies-MatrixT) | `operator` [`-`](wiki#operator-)([`Matrix`](commonmathmatricies-MatrixT)&lt;`T`&gt; m, [`Matrix`](commonmathmatricies-MatrixT)&lt;`T`&gt; n) |
-| [`Matrix`](commonmathmatricies-MatrixT) | `operator` [`/`](wiki#operator-)([`Matrix`](commonmathmatricies-MatrixT)&lt;`T`&gt; m, `double` n) |
+| [`Matrix`](commonmathmatricies-MatrixT) | `operator` [`*`](Matrix<T>#operator-12)(`...`) |
+| [`Matrix`](commonmathmatricies-MatrixT) | `operator` [`+`](Matrix<T>#operator-)([`Matrix`](commonmathmatricies-MatrixT)&lt;`T`&gt; m, [`Matrix`](commonmathmatricies-MatrixT)&lt;`T`&gt; n) |
+| [`Matrix`](commonmathmatricies-MatrixT) | `operator` [`-`](Matrix<T>#operator-)([`Matrix`](commonmathmatricies-MatrixT)&lt;`T`&gt; m, [`Matrix`](commonmathmatricies-MatrixT)&lt;`T`&gt; n) |
+| [`Matrix`](commonmathmatricies-MatrixT) | `operator` [`/`](Matrix<T>#operator-)([`Matrix`](commonmathmatricies-MatrixT)&lt;`T`&gt; m, `double` n) |
 
 #### Public  methods
 | Returns | Name |
 | --- | --- |
-| `double` | [`GetDeterminant`](wiki#getdeterminant)()<br>Getter for the determinant property |
-| [`IMatrix`](commonmathmatricies-IMatrixT) | [`GetInverse`](wiki#getinverse)()<br>Getter for the inverse property |
-| [`IMatrix`](commonmathmatricies-IMatrixT) | [`MatrixOfCofactors`](wiki#matrixofcofactors)()<br>Calculates the matrix of cofactors |
-| [`IMatrix`](commonmathmatricies-IMatrixT) | [`Transpose`](wiki#transpose)()<br>Transposes the matrix |
+| `double` | [`GetDeterminant`](Matrix<T>#getdeterminant)()<br>Getter for the determinant property |
+| [`IMatrix`](commonmathmatricies-IMatrixT) | [`GetInverse`](Matrix<T>#getinverse)()<br>Getter for the inverse property |
+| [`IMatrix`](commonmathmatricies-IMatrixT) | [`MatrixOfCofactors`](Matrix<T>#matrixofcofactors)()<br>Calculates the matrix of cofactors |
+| [`IMatrix`](commonmathmatricies-IMatrixT) | [`Transpose`](Matrix<T>#transpose)()<br>Transposes the matrix |
 
 #### Protected  methods
 | Returns | Name |
 | --- | --- |
-| [`IMatrix`](commonmathmatricies-IMatrixT) | [`CalculateInverse`](wiki#calculateinverse)()<br>Find the inverse of the matrix |
+| [`IMatrix`](commonmathmatricies-IMatrixT) | [`CalculateInverse`](Matrix<T>#calculateinverse)()<br>Find the inverse of the matrix |
 
 ## Details
 ### Summary
